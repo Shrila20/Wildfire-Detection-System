@@ -1,60 +1,63 @@
-# Wildfire Detection System
+# Wildfire Detection and Risk Prediction System
 
 ## Project Overview
-The Wildfire Detection System is a Python-based project that uses Machine Learning and data analysis to identify potential wildfire incidents. It aims to support early fire detection through automated analysis of data.
+A Python-based Wildfire Detection and Risk Prediction System that uses Machine Learning and satellite fire data to identify and classify potential wildfire risk levels.
 
-## Objectives
-- Develop a machine learning-based wildfire detection system.
-- Use datasets to support model training and analysis.
-- Explore automated wildfire identification.
-- Support early detection to improve fire safety.
+The project uses a Random Forest Classifier to analyse geographical coordinates, date information and confidence values to categorise fire risk as Low, Medium or High.
 
 ## Technologies Used
-- **Programming Language:** Python
-- **Machine Learning:** Machine Learning techniques
-- **Data:** Dataset for model training and analysis
-- **Development Tools:** Jupyter Notebook
+- Python
+- Pandas
+- Scikit-learn
+- Random Forest Classifier
+- Streamlit
+- Folium
+- Matplotlib
+- Seaborn
+- Plotly
+- NASA FIRMS API
+
+## Key Features
+- **Wildfire Risk Prediction:** Classifies fire risk into Low, Medium and High categories.
+- **Machine Learning:** Uses a Random Forest Classifier trained on fire-related datasets.
+- **Location-Based Prediction:** Accepts place names or geographical coordinates.
+- **Date-Based Analysis:** Uses date information as a model input.
+- **Real-Time Fire Data:** Retrieves recent satellite fire observations through NASA FIRMS.
+- **Interactive Maps:** Displays nearby fire locations using Folium.
+- **Model Evaluation:** Includes accuracy reports and confusion matrix visualisation.
+
+## Machine Learning Approach
+The project uses a Random Forest Classifier with 100 estimators.
+
+**Input Features:**
+- Latitude
+- Longitude
+- Day of Year
+- Confidence
+
+**Risk Classification:**
+- Low Risk: FRP ≤ 20
+- Medium Risk: 20 < FRP ≤ 50
+- High Risk: FRP > 50
+
+The dataset is divided into training and testing sets using an 80:20 split.
 
 ## Project Structure
 
 ```text
 Wildfire-Detection-System/
 │
-├── data/              # Project dataset
-├── app.py             # Python application
-├── forest.py          # Python source file
-├── Untitled13.ipynb   # Jupyter Notebook
-└── README.md          # Project documentation
+├── data/
+├── app.py
+├── forest.py
+├── Untitled13.ipynb
+└── README.md
 ```
 
-## Features
-- Python-based implementation.
-- Uses data for machine learning.
-- Automated wildfire detection approach.
-- Includes Python scripts and Jupyter Notebook for development and analysis.
-
-## Installation
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/Shrila20/Wildfire-Detection-System.git
-```
-
-2. Navigate to the project directory:
-
-```bash
-cd Wildfire-Detection-System
-```
-
-3. Install the required Python libraries according to the project dependencies.
-
-4. Run the application using the appropriate Python script.
-
-## Project Purpose
-This project demonstrates the application of Python, data analysis and Machine Learning to a real-world environmental safety problem.
+## Project Objective
+To explore how Machine Learning, satellite data and geographical visualisation can be combined to support wildfire monitoring and risk analysis.
 
 ## Author
-**Shrila Naik Tari**
+Shrila Naik Tari
 
 GitHub: https://github.com/Shrila20
