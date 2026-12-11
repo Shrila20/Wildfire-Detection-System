@@ -54,6 +54,22 @@ Wildfire-Detection-System/
 └── README.md
 ```
 
+## Screenshots
+
+### Application Interface
+
+![Wildfire Prediction](Screenshots/Predict.png)
+
+![Recent Fire Activity](Screenshots/Recent.png)
+
+### Model Visualizations
+
+![Wildfire Distribution](Screenshots/Wildfire_Distribution.png)
+
+![Feature Importance](Screenshots/Feature_Importance.png)
+
+![Confusion Matrix](Screenshots/Confusion_Matrix.png)
+
 ## Project Objective
 To explore how Machine Learning, satellite data and geographical visualisation can be combined to support wildfire monitoring and risk analysis.
 
